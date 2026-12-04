@@ -115,7 +115,7 @@
   }
 
   var DEVOCIONAL = {
-    marcador: 'Carregando o devocional mais recente',
+    marcador: 'Leituras e reflexões bíblicas para meditar na Palavra no dia a dia.',
     categoria: 'Devocionais',
     categoriaId: 'z0qPBr',
     rotulo: '📖 Devocional mais recente',
@@ -132,7 +132,7 @@
   };
 
   var NOTICIA = {
-    marcador: 'Carregando a notícia mais recente',
+    marcador: 'Acontecimentos e notícias relacionados à igreja e à comunidade cristã no Brasil e no mundo.',
     rotulo: '📰 Notícia mais recente',
     fonte: '/noticias-do-mundo-cristao',
     categorias: ['Notícias Internacionais', 'Notícias Nacionais'],
@@ -141,7 +141,7 @@
   };
 
   var DESAFIO = {
-    marcador: 'Carregando o desafio bíblico',
+    marcador: 'Questionários e desafios interativos para testar conhecimentos das Escrituras.',
     rotulo: '✨ Desafio Bíblico mais recente',
     tituloPadrao: 'Teste o seu conhecimento',
     link: '/desafios-biblicos',
