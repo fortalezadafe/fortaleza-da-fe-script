@@ -27,7 +27,9 @@
     'image': [
       'https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,h=1072,fit=crop/AE0obrXEWLuD4kLl/o-generoso-amor-de-deus-d7Pi6tZU9OgfXlV8.webp'
     ],
-    'datePublished': '2026-08-14',
+    'datePublished': '2026-08-14T15:00:00Z',
+
+'dateModified': '2026-08-14T15:00:00Z',
     'articleSection': 'Devocionais',
     'inLanguage': 'pt-BR',
     'publisher': {
