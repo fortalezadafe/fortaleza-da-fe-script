@@ -29,7 +29,7 @@
       '@id': articleUrl
     },
     'headline': 'O generoso amor de Deus — Perdão e Compaixão',
-    'description': 'O perdão e a compaixão transformam nossas relações. Descubra como o amor de Deus nos capacita a perdoar generosamente e viver em completa harmonia diária com todos.',
+    'description': 'O perdão e compaixão transformam nossas relações. Descubra como o amor de Deus nos capacita a perdoar generosamente e viver em completa harmonia diária com todos.',
     'image': [
       'https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,h=1072,fit=crop/AE0obrXEWLuD4kLl/o-generoso-amor-de-deus-d7Pi6tZU9OgfXlV8.webp'
     ],
